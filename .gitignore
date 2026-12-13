@@ -1,0 +1,18 @@
+# gerados pelo script de carga
+carga/dump/
+carga/log/
+
+# ArcGIS Pro (o projeto local não faz parte do repositório)
+*.aprx
+*.atbx
+*.gdb/
+*.sde
+.backups/
+GpMessages/
+ImportLog/
+Index/
+
+# credenciais
+pgpass.conf
+.pgpass
+*.env
